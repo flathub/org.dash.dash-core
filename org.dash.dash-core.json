@@ -34,8 +34,8 @@
                     "only-arches": [
                         "x86_64"
                     ],
-                    "url": "https://github.com/dashpay/dash/releases/download/v24.0.6/dashcore-24.0.6-x86_64-linux-gnu.tar.gz",
-                    "sha256": "0da3e52a7e0c188e6d212c5f8ebfe069c56f796f1d9d64026e0e2aa8865ec0c7",
+                    "url": "https://github.com/dashpay/dash/releases/download/v24.0.7/dashcore-24.0.7-x86_64-linux-gnu.tar.gz",
+                    "sha256": "7bf05f38125ed778b9423f8a624573e47b913f71b40680a1c8bb3a29dbd2c9a0",
                     "x-checker-data": {
                         "type": "github",
                         "repo": "dashpay/dash",
@@ -49,8 +49,8 @@
                     "only-arches": [
                         "aarch64"
                     ],
-                    "url": "https://github.com/dashpay/dash/releases/download/v24.0.6/dashcore-24.0.6-aarch64-linux-gnu.tar.gz",
-                    "sha256": "cd6cc34d2b1f942e0975bda2aeca8752cdd2b4ef2e820a7ee9cc85c8f3415c90",
+                    "url": "https://github.com/dashpay/dash/releases/download/v24.0.7/dashcore-24.0.7-aarch64-linux-gnu.tar.gz",
+                    "sha256": "2b4a6ebe9b9338ec8d52af90259506fbf3c89b41415c0ac546659c382a88aa49",
                     "x-checker-data": {
                         "type": "github",
                         "repo": "dashpay/dash",
@@ -86,8 +86,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://raw.githubusercontent.com/dashpay/dash/v24.0.6/contrib/flatpak/org.dash.dash-core.metainfo.xml",
-                    "sha256": "a76dc6cfe0b4ccde7a15a9536312200ace402f8821717a9e0907aa1e4eb036fb",
+                    "url": "https://raw.githubusercontent.com/dashpay/dash/v24.0.7/contrib/flatpak/org.dash.dash-core.metainfo.xml",
+                    "sha256": "63716e0e8fd82ef017217edd95ed54fe25c2ae4821f037bab4749cdcef127dfd",
                     "x-checker-data": {
                         "type": "json",
                         "url": "https://api.github.com/repos/dashpay/dash/releases/latest",
